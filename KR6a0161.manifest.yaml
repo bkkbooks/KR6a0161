@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6a0161_000.yaml, hash: 'sha256:80dfb42d0af015b3067a7aebb1e0a1008c5b4d99124e96dc200cf64a7d92a35d'}
-  - {seq: 1, filename: KR6a0161_001.yaml, hash: 'sha256:35bd80b21fa63eb00afc8d8bc0ab0ab0c4e4fd4ad9d6fa75691a5bf7a371dfef'}
+  - {seq: 0, filename: KR6a0161_000.yaml, hash: 'sha256:cdc159720b056ad335b64955d11d9587974c722bb49bb92f7369e6d488263c12'}
+  - {seq: 1, filename: KR6a0161_001.yaml, hash: 'sha256:5fe2ba462e2c9f4bc2e15827c9b10437ca91c0d872f208c9e2fcd98b67f3260b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0161_000.markers.yaml, hash: 'sha256:2ebae94163faff8acc05da1b2f2cfec70a34000a74880db86ec86f493be9f703'}
-  - {seq: 1, role: markers, filename: assets/KR6a0161_001.markers.yaml, hash: 'sha256:49c97c710b5bc082f056712863c2c2d63b689d979137ff993e3848bfb6f60d92'}
+  - {seq: 0, role: markers, filename: assets/KR6a0161_000.markers.yaml, hash: 'sha256:ad77d13f2a3bd40b9e6c15880e55bb71bd4e2b512accf9cb31706c8179bf053a'}
+  - {seq: 1, role: markers, filename: assets/KR6a0161_001.markers.yaml, hash: 'sha256:49433ccda70d98b072116fd6c6af2c8b8564eeb11cf7926b584c5cb92dea4745'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,7 +47,4 @@ table_of_contents:
   label: 佛說人本欲生經
   type: juan
   level: 1
-hash: sha256:e2681824c26e9fd95565bfd3fccc6e3750770cd23e95020a8a3c5e4574328892
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e5a540a2f0c87528f7eecc33fe2c1fbf3231d5257b38a397104bc2c84d67f794

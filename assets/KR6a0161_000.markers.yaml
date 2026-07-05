@@ -51,9 +51,7 @@ markers:
   - {type: punctuation, offset: 95, content: 。, id: KR6a0161_T_000-bkkpn35}
   - {type: punctuation, offset: 103, content: 、, id: KR6a0161_T_000-bkkpn36}
   - {type: line-break, offset: 107, content: '', id: KR6a0161_T_000-0001a11, ed: T, 'n': 0001a11}
-  - {type: substitution, offset: 110, original: 愉, replacement: 愈, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3915}}
   - {type: punctuation, offset: 111, content: ，, id: KR6a0161_T_000-bkkpn37}
-  - {type: substitution, offset: 115, original: 愉, replacement: 愈, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3915}}
   - {type: punctuation, offset: 122, content: 、, id: KR6a0161_T_000-bkkpn38}
   - {type: line-break, offset: 124, content: '', id: KR6a0161_T_000-0001a12, ed: T, 'n': 0001a12}
   - {type: punctuation, offset: 133, content: ，, id: KR6a0161_T_000-bkkpn39}
@@ -96,4 +94,4 @@ markers:
   - {type: line-break, offset: 283, content: '', id: KR6a0161_T_000-0001a24, ed: T, 'n': 0001a24}
   body: []
   back: []
-hash: sha256:2ebae94163faff8acc05da1b2f2cfec70a34000a74880db86ec86f493be9f703
+hash: sha256:ad77d13f2a3bd40b9e6c15880e55bb71bd4e2b512accf9cb31706c8179bf053a
