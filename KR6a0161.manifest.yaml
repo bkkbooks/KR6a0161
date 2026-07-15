@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0161/v1
 canonical_location: https://kanripo.org/bkk/KR6a0161/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 人本欲生經註
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6a0161_000.yaml, hash: 'sha256:cdc159720b056ad335b64955d11d9587974c722bb49bb92f7369e6d488263c12'}
-  - {seq: 1, filename: KR6a0161_001.yaml, hash: 'sha256:5fe2ba462e2c9f4bc2e15827c9b10437ca91c0d872f208c9e2fcd98b67f3260b'}
+  - {seq: 0, filename: KR6a0161_000.yaml, hash: 'sha256:80dfb42d0af015b3067a7aebb1e0a1008c5b4d99124e96dc200cf64a7d92a35d'}
+  - {seq: 1, filename: KR6a0161_001.yaml, hash: 'sha256:15b768b2037146ebd38521295af402f3ae01fbc55b6924da9e34447234e1b8fb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0161_000.markers.yaml, hash: 'sha256:ad77d13f2a3bd40b9e6c15880e55bb71bd4e2b512accf9cb31706c8179bf053a'}
-  - {seq: 1, role: markers, filename: assets/KR6a0161_001.markers.yaml, hash: 'sha256:49433ccda70d98b072116fd6c6af2c8b8564eeb11cf7926b584c5cb92dea4745'}
+  - {seq: 0, role: markers, filename: assets/KR6a0161_000.markers.yaml, hash: 'sha256:c19e81d138c04268a08768f95746cd8f89cd1a5dd340a92c528f34750ee428a3'}
+  - {seq: 1, role: markers, filename: assets/KR6a0161_001.markers.yaml, hash: 'sha256:3dbad2ee55d83453d48dc5318774b96fc51c9cd176bdd5cfd83f8c2fbdee45ac'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,4 +47,7 @@ table_of_contents:
   label: 佛說人本欲生經
   type: juan
   level: 1
-hash: sha256:e5a540a2f0c87528f7eecc33fe2c1fbf3231d5257b38a397104bc2c84d67f794
+hash: sha256:4853be116ba9c53c000e6fa75b47c07b74b137f7467191416aa4b0cf30eb953f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
