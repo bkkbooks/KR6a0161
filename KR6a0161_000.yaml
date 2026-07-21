@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6a0161/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 人本欲生經序人本欲生經者照于十二因緣而成四諦也本癡也欲愛也生生死也略舉十二之三以為因也人在生死莫不浪滯於三世飄縈於九止稠繆八縛者也十二因緣於九止則第一人亦天也四諦所鑒鑒乎九止八解所正正于八邪邪正則無往而不恬止鑒則無往而不愈無往而不愈故能洞照傍通無往而不恬故能神變應會神變應會則不疾而速洞照傍通則不言而化不言而化故無棄人不疾而速故無遺物物之不遺人之不棄斯禪智之由也故經曰道從禪智得近泥洹豈虛也哉誠近歸之也斯經似安世高譯為晉言也言古文悉義妙理婉覩其幽堂之美闕庭之富者或寡矣安每攬其文欲罷不能所樂而玩者三觀之妙也所思而在者想滅之辭也敢以餘暇為之撮注其義同而文別者無所加訓焉
   hash: sha256:13a9306fedce4c91293b46b0819014abf5c4c75f61131e0dfec701f1d3c25d2b
   markers:
   - {type: 序, offset: 0, content: 人本欲生經序, id: KR6a0161_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 人本欲生經註
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T33/T33n1693.xml
     old_id: T33n1693
-hash: sha256:80dfb42d0af015b3067a7aebb1e0a1008c5b4d99124e96dc200cf64a7d92a35d
+hash: sha256:ea548db8ca49a9d61176c6a426a410d4f546d6db52fb2af4816414ff0df376da

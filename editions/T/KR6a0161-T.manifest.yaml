@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6a0161_000-T.yaml, hash: 'sha256:cdc159720b056ad335b64955d11d9587974c722bb49bb92f7369e6d488263c12'}
+  - {seq: 0, filename: KR6a0161_000-T.yaml, hash: 'sha256:4c9a3ab9e2ce33b980fa934d7cdf1c89bc47fc4ef0dcde232c3de5c12c99fe70'}
   - {seq: 1, filename: KR6a0161_001-T.yaml, hash: 'sha256:5fe2ba462e2c9f4bc2e15827c9b10437ca91c0d872f208c9e2fcd98b67f3260b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0161_000-T.markers.yaml, hash: 'sha256:8e54944b46d233cac5cee162341b364dfece0021b085195f00ddcc1058e1ab04'}
+  - {seq: 0, role: markers, filename: assets/KR6a0161_000-T.markers.yaml, hash: 'sha256:1d87865dc864042d5be96ae1f843f695453fc6e814a4c52bd88f32e88a287c8d'}
   - {seq: 1, role: markers, filename: assets/KR6a0161_001-T.markers.yaml, hash: 'sha256:51d007ebbc2cfc169ee7c4cda8bd0428f453c470013bd1597e06c907f45ac33a'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6a0161_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 人本欲生經序
@@ -45,4 +45,4 @@ table_of_contents:
   label: 佛說人本欲生經
   type: juan
   level: 1
-hash: sha256:afb3de105d3dda2d4e042a43a9e45c2f638a0ef806c14e0c9959337866122d23
+hash: sha256:2f1921aa9b41ffb1b11288cd80aa3f51c8c5618175b314f011abed3f60d60442
